@@ -42,7 +42,5 @@ matricNumber: '25-10mss108',    department: 'Software Engineering',
         'Flutter.',
     email: 'adeyeyeoluwafemi9@gmail.com',
     phone: '+234 800 930 2040',
-    github: '@your-github-handle',
-    photoAsset: 'assets/images/avatar.png',
-  );
+github: '@adeyeyeoluwafemi9-sys',  );
 }
