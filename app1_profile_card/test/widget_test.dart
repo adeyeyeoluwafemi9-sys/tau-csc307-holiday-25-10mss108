@@ -21,8 +21,7 @@ void main() {
     );
 
     await tester.pumpWidget(const StudentIdApp());
-    expect(find.text('AS'), findsOneWidget);
-
+expect(find.text('AO'), findsOneWidget);
     await tester.tap(find.byType(Switch));
     await tester.pumpAndSettle();
     final context = tester.element(find.byType(Scaffold));
@@ -32,8 +31,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Email'));
     await tester.pump();
-    expect(copied, 'ada.student@example.com');
-    expect(find.text('Copied email to clipboard'), findsOneWidget);
+expect(copied, 'adeyeyeoluwafemi9@gmail.com');    expect(find.text('Copied email to clipboard'), findsOneWidget);
   });
 
   for (final width in [360.0, 430.0, 1280.0]) {
