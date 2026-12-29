@@ -36,8 +36,7 @@ class StudentProfile {
   // Placeholder data: replace with your own details.
   static const sample = StudentProfile(
     fullName: 'Adeyeye Oluwafemi',
-    matricNumber: '22/10mss108',
-    department: 'Software Engineering',
+matricNumber: '25-10mss108',    department: 'Software Engineering',
     level: '300 Level',
     bio: 'Software Engineering student learning to build mobile apps with '
         'Flutter.',
