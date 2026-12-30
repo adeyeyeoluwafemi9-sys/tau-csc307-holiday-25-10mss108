@@ -30,9 +30,9 @@ A student profile application featuring:
 
 **Screenshots**
 
-![App 1 Screenshot 1](app1_profile_card/screenshots/Screenshot%202026-12-29%20132220.png)
+![App 1 Light Mode](app1_profile_card/screenshots/light-mode.png)
 
-![App 1 Screenshot 2](app1_profile_card/screenshots/Screenshot%202026-12-29%20132237.png)
+![App 1 Dark Mode](app1_profile_card/screenshots/dark-mode.png)
 
 ### App 2: Smart Unit and CGPA Calculator
 
